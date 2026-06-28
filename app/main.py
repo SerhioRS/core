@@ -1,9 +1,13 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 import uvicorn
+from dotenv import load_dotenv
+import os
+
+load_dotenv()
 
 app = FastAPI(
-    titile="Core app api",
+    title="Core app api",
     description="after think about",
     version="1.0.0"
 )
