@@ -1,0 +1,24 @@
+{
+  "name": "@core/core",
+  "version": "1.0.0",
+  "description": "Core utilites and shared setup",
+  "type": "commonjs",
+  "author": {
+    "name": "sergey",
+    "email": "emdetey21@yandex.ru"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "license": "ISC",
+  "peerDependencies": {
+    "prettier": "^3.0.0"
+  },
+  "dependencies": {
+    "@trivago/prettier-plugin-sort-imports": "^5.2.2",
+    "yarn": "^1.22.22"
+  },
+  "exports": {
+    "prettier": "./src/prettier.config.mjs"
+  }
+}
